@@ -13,7 +13,7 @@ body_mass_g = st.number_input("Body mass (g)", value=3950.0)
 sex = st.selectbox("Sex", ["Male", "Female"])
 
 # 1. URL
-url = "http://localhost:8000/predict"
+url = st.secrets["API_URL"] + "/predict"
 
 # 2. Parameter
 params = {
